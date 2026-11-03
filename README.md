@@ -2,7 +2,9 @@
 
 Programma per progettare e provare antenne da radioamatore prima di salire sul tetto. · *Design and try out amateur radio antennas before you climb onto the roof.*
 
-**[Scarica l'ultima versione / Download the latest version](https://github.com/IU1WXY/radiante-releases/releases/latest)** · Windows 10/11, 64 bit
+**[Scarica l'ultima versione / Download the latest version](https://github.com/IU1WXY/radiante-releases/releases/latest)** · Windows 10/11 · macOS 12+ (Apple Silicon e Intel) · Linux, 64 bit
+
+*macOS: al primo avvio clic destro sull'app → Apri (l'app non è firmata da Apple). · On first launch right-click the app → Open (not signed by Apple).*
 
 Radiante è gratuito, ma chiede una licenza gratuita: registrati su **[iu1wxy.com/radiante](https://iu1wxy.com/radiante)** e ricevi per email il file `radiante.aslic`. Al primo avvio, nella finestra Licenza, premi *Carica licenza...* e scegli il file.
 
